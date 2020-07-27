@@ -1,5 +1,5 @@
 ![Cover image](https://repository-images.githubusercontent.com/282487692/6b10d100-ce93-11ea-8d22-10a9fba3ab9d)
-Welcome to the Black Boys Code template wiki!
+## Welcome to the Black Boys Code template wiki!
 - How-tos
 - Configuration settings lists
 - Useful links
